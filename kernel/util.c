@@ -1,7 +1,7 @@
 #include <linux/mm.h>
-#include <linux/pgtable.h>
 #include <linux/printk.h>
 #include <asm/current.h>
+#include <asm/pgtable.h>
 
 #include "util.h"
 
