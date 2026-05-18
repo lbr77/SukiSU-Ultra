@@ -2,6 +2,7 @@
 #define __KSU_H_SECCOMP_CACHE
 
 #include <linux/fs.h>
+#include <linux/seccomp.h>
 #include <linux/version.h>
 
 #if LINUX_VERSION_CODE >=                                                      \
@@ -9,5 +10,7 @@
 extern void ksu_seccomp_clear_cache(struct seccomp_filter *filter, int nr);
 extern void ksu_seccomp_allow_cache(struct seccomp_filter *filter, int nr);
 #endif
+
+extern void ksu_allow_current_reboot_supercall(void);
 
 #endif
